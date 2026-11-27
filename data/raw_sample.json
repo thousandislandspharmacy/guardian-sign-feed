@@ -66,107 +66,103 @@
   ],
   "first_two_products": [
     {
-      "id": 1050294129,
-      "name": "Women's Fleece Lounge Pants",
+      "id": 1051556588,
+      "name": "POT OF GOLD",
       "sale_story": null,
       "sku": null,
-      "description": null,
+      "description": "Chocolate 243g-245g",
       "disclaimer_text": null,
-      "valid_from_timestamp": "2026-11-20T00:00:00-05:00",
-      "valid_to_timestamp": "2026-11-26T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_items/438750683/1792836670/extra_large.jpg",
+      "valid_from_timestamp": "2026-11-27T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-03T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24434690/d10b0e4a-d471-11f1-a01d-4e9b47e8154f/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
       "custom_id_field_4": null,
       "custom_id_field_5": null,
       "custom_id_field_6": null,
-      "valid_from": "2026-11-20",
-      "valid_to": "2026-11-26",
+      "valid_from": "2026-11-27",
+      "valid_to": "2026-12-03",
       "categories": [
         "Grocery"
       ],
       "pre_price_text": "",
-      "price_text": "7.99",
+      "price_text": "8.99",
       "post_price_text": "ea.",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 6290.46,
-      "bottom": -959.03,
-      "right": 6918.31,
-      "top": -450.45,
-      "page": 5,
+      "left": 558.24,
+      "bottom": -2409.03,
+      "right": 788.68,
+      "top": -2161.51,
+      "page": 1,
       "item_categories": {
         "l1": {
           "confidence": null,
-          "category_name": "Apparel & Accessories",
-          "google_category_id": 34
+          "category_name": "Food, Beverages & Tobacco",
+          "google_category_id": 319
         },
         "l2": {
           "confidence": null,
-          "category_name": "Clothing",
-          "google_category_id": 35
+          "category_name": "Food Items",
+          "google_category_id": 342
         },
         "l3": {
           "confidence": null,
-          "category_name": "Sleepwear & Loungewear",
-          "google_category_id": 43
+          "category_name": "Candy & Chocolate",
+          "google_category_id": 2682
         },
-        "l4": {
-          "confidence": null,
-          "category_name": "Loungewear",
-          "google_category_id": 1437
-        },
+        "l4": null,
         "l5": null,
         "l6": null,
         "l7": null
       },
-      "flyer_id": 8207538,
+      "flyer_id": 8214521,
       "page_destination": null,
       "in_store_only": false,
       "item_type": 1,
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "",
+      "brand": "Pot of Gold",
       "images": [
-        "https://f.wishabi.net/page_items/438750683/1792836670/extra_large.jpg"
+        "https://f.wishabi.net/page_pdf_images/24434690/d10b0e4a-d471-11f1-a01d-4e9b47e8154f/x_large"
       ],
       "original_price": null,
       "hide_flyer_item_ttm_links_outside_validity": false,
       "sub_items": []
     },
     {
-      "id": 1050294297,
-      "name": "FIXODENT",
-      "sale_story": null,
+      "id": 1051557199,
+      "name": "Option+",
+      "sale_story": "Save up to $11.00",
       "sku": null,
-      "description": "Adhesive Denture Cream",
+      "description": "Nicotine Gum\n105's Selected Types",
       "disclaimer_text": null,
-      "valid_from_timestamp": "2026-11-20T00:00:00-05:00",
-      "valid_to_timestamp": "2026-11-26T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24403481/351dc46a-cf16-11f1-a0ef-965148ca3b93/x_large",
+      "valid_from_timestamp": "2026-11-27T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-03T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24434714/b39c8f14-d471-11f1-a34c-26141b7c2d39/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
       "custom_id_field_4": null,
       "custom_id_field_5": null,
       "custom_id_field_6": null,
-      "valid_from": "2026-11-20",
-      "valid_to": "2026-11-26",
+      "valid_from": "2026-11-27",
+      "valid_to": "2026-12-03",
       "categories": [
-        "Grocery"
+        "Health & Wellness"
       ],
       "pre_price_text": "",
-      "price_text": "13.99",
+      "price_text": "25.99",
       "post_price_text": "ea.",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 13493.4,
-      "bottom": -1444.16,
-      "right": 13740.1,
-      "top": -1183.51,
-      "page": 9,
+      "left": 23607.3,
+      "bottom": -1176.89,
+      "right": 23842.2,
+      "top": -910.38,
+      "page": 14,
       "item_categories": {
         "l1": {
           "confidence": null,
@@ -175,35 +171,31 @@
         },
         "l2": {
           "confidence": null,
-          "category_name": "Personal Care",
-          "google_category_id": 727
+          "category_name": "Health Care",
+          "google_category_id": 710
         },
         "l3": {
           "confidence": null,
-          "category_name": "Oral Care",
-          "google_category_id": 739
+          "category_name": "Smoking Cessation",
+          "google_category_id": 724
         },
-        "l4": {
-          "confidence": null,
-          "category_name": "Denture Adhesives",
-          "google_category_id": 3583
-        },
+        "l4": null,
         "l5": null,
         "l6": null,
         "l7": null
       },
-      "flyer_id": 8207538,
+      "flyer_id": 8214521,
       "page_destination": null,
       "in_store_only": false,
       "item_type": 1,
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "Fixodent",
+      "brand": "Option +",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24403481/351dc46a-cf16-11f1-a0ef-965148ca3b93/x_large"
+        "https://f.wishabi.net/page_pdf_images/24434714/b39c8f14-d471-11f1-a34c-26141b7c2d39/x_large"
       ],
-      "original_price": null,
+      "original_price": "36.99",
       "hide_flyer_item_ttm_links_outside_validity": false,
       "sub_items": []
     }
