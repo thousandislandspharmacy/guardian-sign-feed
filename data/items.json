@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:51:20+00:00",
+  "generated_at": "2026-11-28T18:40:11+00:00",
   "publication": {
     "id": 8214521,
     "name": "Promotional Flyer 25 km",
@@ -199,13 +199,13 @@
       ]
     },
     {
-      "name": "Option+ \u2014 Bracing and Support Selected Types and Sizes",
+      "name": "Option+ \u2014 Sport Tape Selected Types",
       "price": "30% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24434705/abb18a20-d471-11f1-bd3f-227bddd56f7c/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24434705/b370d126-d471-11f1-bd3f-227bddd56f7c/x_large",
       "story": "",
       "brands": [
-        "Option +"
+        "Option+"
       ]
     },
     {
@@ -219,23 +219,23 @@
       ]
     },
     {
-      "name": "BUCKLEY'S \u2014 Dry Cough Extra Strength Syrup 150mL-250mL or Option+ Herbal Cough Drops 20's Selected Types",
+      "name": "Option+ \u2014 Bracing and Support Selected Types and Sizes",
       "price": "30% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24434690/0ffad73e-d472-11f1-a01d-4e9b47e8154f/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24434705/abb18a20-d471-11f1-bd3f-227bddd56f7c/x_large",
       "story": "",
       "brands": [
-        "Buckley's"
+        "Option +"
       ]
     },
     {
-      "name": "POT OF GOLD \u2014 Chocolate 243g-245g",
-      "price": "$8.99",
+      "name": "THRIVE \u2014 Gum or Lozenges 24's-36's Selected Types",
+      "price": "$14.49",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24434690/d10b0e4a-d471-11f1-a01d-4e9b47e8154f/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24434695/aeae050a-d471-11f1-89f9-7a426c65061c/x_large",
       "story": "",
       "brands": [
-        "Pot of Gold"
+        "Thrive"
       ]
     },
     {
@@ -347,12 +347,14 @@
       ]
     },
     {
-      "name": "HERSHEY, JOLLY RANCHER, ICE BREAKERS, GLOSETTS or MILK DUDS \u2014 Bars Selected Types and Sizes",
-      "price": "$4.00",
-      "qualifier": "2/",
-      "image": "https://f.wishabi.net/page_pdf_images/24434714/ced8e070-d471-11f1-a34c-26141b7c2d39/x_large",
+      "name": "KINDER SURPRISE \u2014 Hollow Milk Chocolate Santa 75g",
+      "price": "$4.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24434698/a714c554-d471-11f1-80c7-32ef759dfb0b/x_large",
       "story": "",
-      "brands": []
+      "brands": [
+        "KINDER SURPRISE"
+      ]
     }
   ]
 }

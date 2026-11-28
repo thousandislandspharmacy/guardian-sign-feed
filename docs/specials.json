@@ -5,7 +5,7 @@
   "valid_from": "2026-11-27",
   "valid_to": "2026-12-03"
  },
- "generated_at": "2026-11-27T19:51:20+00:00",
+ "generated_at": "2026-11-28T18:40:11+00:00",
  "flyer_url": "https://www.guardian-ida-remedysrx.ca/en/flyer?storeCode=7063802&retailerId=guardian",
  "items": [
   {
@@ -142,7 +142,7 @@
    "image": "img/18.png"
   },
   {
-   "name": "Option+ \u2014 Bracing and Support Selected Types and Sizes",
+   "name": "Option+ \u2014 Sport Tape Selected Types",
    "price": "30% OFF",
    "qualifier": "",
    "story": "",
@@ -156,15 +156,15 @@
    "image": "img/20.png"
   },
   {
-   "name": "BUCKLEY'S \u2014 Dry Cough Extra Strength Syrup 150mL-250mL or Option+ Herbal Cough Drops 20's Selected Types",
+   "name": "Option+ \u2014 Bracing and Support Selected Types and Sizes",
    "price": "30% OFF",
    "qualifier": "",
    "story": "",
    "image": "img/21.png"
   },
   {
-   "name": "POT OF GOLD \u2014 Chocolate 243g-245g",
-   "price": "$8.99",
+   "name": "THRIVE \u2014 Gum or Lozenges 24's-36's Selected Types",
+   "price": "$14.49",
    "qualifier": "",
    "story": "",
    "image": "img/22.png"
@@ -247,9 +247,9 @@
    "image": "img/33.png"
   },
   {
-   "name": "HERSHEY, JOLLY RANCHER, ICE BREAKERS, GLOSETTS or MILK DUDS \u2014 Bars Selected Types and Sizes",
-   "price": "$4.00",
-   "qualifier": "2/",
+   "name": "KINDER SURPRISE \u2014 Hollow Milk Chocolate Santa 75g",
+   "price": "$4.99",
+   "qualifier": "",
    "story": "",
    "image": "img/34.png"
   }

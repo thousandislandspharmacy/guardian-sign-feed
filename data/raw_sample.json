@@ -66,15 +66,15 @@
   ],
   "first_two_products": [
     {
-      "id": 1051556588,
-      "name": "POT OF GOLD",
+      "id": 1051556794,
+      "name": "BEANO",
       "sale_story": null,
       "sku": null,
-      "description": "Chocolate 243g-245g",
+      "description": "Tablets 30's",
       "disclaimer_text": null,
       "valid_from_timestamp": "2026-11-27T00:00:00-05:00",
       "valid_to_timestamp": "2026-12-03T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24434690/d10b0e4a-d471-11f1-a01d-4e9b47e8154f/x_large",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24434695/ac9e1de0-d471-11f1-89f9-7a426c65061c/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
@@ -87,82 +87,15 @@
         "Grocery"
       ],
       "pre_price_text": "",
-      "price_text": "8.99",
+      "price_text": "7.99",
       "post_price_text": "ea.",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 558.24,
-      "bottom": -2409.03,
-      "right": 788.68,
-      "top": -2161.51,
-      "page": 1,
-      "item_categories": {
-        "l1": {
-          "confidence": null,
-          "category_name": "Food, Beverages & Tobacco",
-          "google_category_id": 319
-        },
-        "l2": {
-          "confidence": null,
-          "category_name": "Food Items",
-          "google_category_id": 342
-        },
-        "l3": {
-          "confidence": null,
-          "category_name": "Candy & Chocolate",
-          "google_category_id": 2682
-        },
-        "l4": null,
-        "l5": null,
-        "l6": null,
-        "l7": null
-      },
-      "flyer_id": 8214521,
-      "page_destination": null,
-      "in_store_only": false,
-      "item_type": 1,
-      "average_rating": null,
-      "web_commission_url": null,
-      "item_web_url": null,
-      "brand": "Pot of Gold",
-      "images": [
-        "https://f.wishabi.net/page_pdf_images/24434690/d10b0e4a-d471-11f1-a01d-4e9b47e8154f/x_large"
-      ],
-      "original_price": null,
-      "hide_flyer_item_ttm_links_outside_validity": false,
-      "sub_items": []
-    },
-    {
-      "id": 1051557199,
-      "name": "Option+",
-      "sale_story": "Save up to $11.00",
-      "sku": null,
-      "description": "Nicotine Gum\n105's Selected Types",
-      "disclaimer_text": null,
-      "valid_from_timestamp": "2026-11-27T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-03T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24434714/b39c8f14-d471-11f1-a34c-26141b7c2d39/x_large",
-      "custom_id_field_1": null,
-      "custom_id_field_2": null,
-      "custom_id_field_3": null,
-      "custom_id_field_4": null,
-      "custom_id_field_5": null,
-      "custom_id_field_6": null,
-      "valid_from": "2026-11-27",
-      "valid_to": "2026-12-03",
-      "categories": [
-        "Health & Wellness"
-      ],
-      "pre_price_text": "",
-      "price_text": "25.99",
-      "post_price_text": "ea.",
-      "hosted_coupon_image": null,
-      "hide_brand_in_pop": false,
-      "left": 23607.3,
-      "bottom": -1176.89,
-      "right": 23842.2,
-      "top": -910.38,
-      "page": 14,
+      "left": 3005.21,
+      "bottom": -2078.89,
+      "right": 3400.42,
+      "top": -1827.55,
+      "page": 3,
       "item_categories": {
         "l1": {
           "confidence": null,
@@ -176,8 +109,8 @@
         },
         "l3": {
           "confidence": null,
-          "category_name": "Smoking Cessation",
-          "google_category_id": 724
+          "category_name": "Medicine & Drugs",
+          "google_category_id": 719
         },
         "l4": null,
         "l5": null,
@@ -191,11 +124,78 @@
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "Option +",
+      "brand": "Beano",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24434714/b39c8f14-d471-11f1-a34c-26141b7c2d39/x_large"
+        "https://f.wishabi.net/page_pdf_images/24434695/ac9e1de0-d471-11f1-89f9-7a426c65061c/x_large"
       ],
-      "original_price": "36.99",
+      "original_price": null,
+      "hide_flyer_item_ttm_links_outside_validity": false,
+      "sub_items": []
+    },
+    {
+      "id": 1051556783,
+      "name": "THRIVE",
+      "sale_story": null,
+      "sku": null,
+      "description": "Gum or Lozenges\n24's-36's\nSelected Types",
+      "disclaimer_text": null,
+      "valid_from_timestamp": "2026-11-27T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-03T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24434695/aeae050a-d471-11f1-89f9-7a426c65061c/x_large",
+      "custom_id_field_1": null,
+      "custom_id_field_2": null,
+      "custom_id_field_3": null,
+      "custom_id_field_4": null,
+      "custom_id_field_5": null,
+      "custom_id_field_6": null,
+      "valid_from": "2026-11-27",
+      "valid_to": "2026-12-03",
+      "categories": [
+        "Health & Wellness"
+      ],
+      "pre_price_text": "",
+      "price_text": "14.49",
+      "post_price_text": "ea.",
+      "hosted_coupon_image": null,
+      "hide_brand_in_pop": false,
+      "left": 3826.42,
+      "bottom": -2074.49,
+      "right": 4240.22,
+      "top": -1811.28,
+      "page": 3,
+      "item_categories": {
+        "l1": {
+          "confidence": null,
+          "category_name": "Food, Beverages & Tobacco",
+          "google_category_id": 319
+        },
+        "l2": {
+          "confidence": null,
+          "category_name": "Food Items",
+          "google_category_id": 342
+        },
+        "l3": {
+          "confidence": null,
+          "category_name": "Candy & Gum",
+          "google_category_id": 344
+        },
+        "l4": null,
+        "l5": null,
+        "l6": null,
+        "l7": null
+      },
+      "flyer_id": 8214521,
+      "page_destination": null,
+      "in_store_only": false,
+      "item_type": 1,
+      "average_rating": null,
+      "web_commission_url": null,
+      "item_web_url": null,
+      "brand": "Thrive",
+      "images": [
+        "https://f.wishabi.net/page_pdf_images/24434695/aeae050a-d471-11f1-89f9-7a426c65061c/x_large"
+      ],
+      "original_price": null,
       "hide_flyer_item_ttm_links_outside_validity": false,
       "sub_items": []
     }
