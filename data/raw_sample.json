@@ -66,36 +66,36 @@
   ],
   "first_two_products": [
     {
-      "id": 1051556794,
-      "name": "BEANO",
-      "sale_story": null,
+      "id": 1053064592,
+      "name": "Option+ Laxative Extra Strength Tablets 25mg",
+      "sale_story": "Save up to $3.80",
       "sku": null,
-      "description": "Tablets 30's",
+      "description": "24's",
       "disclaimer_text": null,
-      "valid_from_timestamp": "2026-11-27T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-03T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24434695/ac9e1de0-d471-11f1-89f9-7a426c65061c/x_large",
+      "valid_from_timestamp": "2026-12-04T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-10T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24470752/86696a16-dbd9-11f1-a62e-beb066525790/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
       "custom_id_field_4": null,
       "custom_id_field_5": null,
       "custom_id_field_6": null,
-      "valid_from": "2026-11-27",
-      "valid_to": "2026-12-03",
+      "valid_from": "2026-12-04",
+      "valid_to": "2026-12-10",
       "categories": [
-        "Grocery"
+        "Health & Wellness"
       ],
       "pre_price_text": "",
-      "price_text": "7.99",
+      "price_text": "4.99",
       "post_price_text": "ea.",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 3005.21,
-      "bottom": -2078.89,
-      "right": 3400.42,
-      "top": -1827.55,
-      "page": 3,
+      "left": 17945.0,
+      "bottom": -633.45,
+      "right": 18178.6,
+      "top": -377.8,
+      "page": 11,
       "item_categories": {
         "l1": {
           "confidence": null,
@@ -117,83 +117,87 @@
         "l6": null,
         "l7": null
       },
-      "flyer_id": 8214521,
+      "flyer_id": 8223070,
       "page_destination": null,
       "in_store_only": false,
       "item_type": 1,
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "Beano",
+      "brand": "Option +",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24434695/ac9e1de0-d471-11f1-89f9-7a426c65061c/x_large"
+        "https://f.wishabi.net/page_pdf_images/24470752/86696a16-dbd9-11f1-a62e-beb066525790/x_large"
       ],
-      "original_price": null,
+      "original_price": "7.99",
       "hide_flyer_item_ttm_links_outside_validity": false,
       "sub_items": []
     },
     {
-      "id": 1051556783,
-      "name": "THRIVE",
+      "id": 1053064093,
+      "name": "COLGATE, TOM'S OR G-U-M",
       "sale_story": null,
       "sku": null,
-      "description": "Gum or Lozenges\n24's-36's\nSelected Types",
+      "description": "Toothpaste, Manual Brushes, Mouthwash 500mL, EASY THREAD Floss or Toothbrush Selected Types and Sizes",
       "disclaimer_text": null,
-      "valid_from_timestamp": "2026-11-27T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-03T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24434695/aeae050a-d471-11f1-89f9-7a426c65061c/x_large",
+      "valid_from_timestamp": "2026-12-04T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-10T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24470731/9dfcc9ca-dbd9-11f1-afad-e6e692ff6827/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
       "custom_id_field_4": null,
       "custom_id_field_5": null,
       "custom_id_field_6": null,
-      "valid_from": "2026-11-27",
-      "valid_to": "2026-12-03",
+      "valid_from": "2026-12-04",
+      "valid_to": "2026-12-10",
       "categories": [
         "Health & Wellness"
       ],
       "pre_price_text": "",
-      "price_text": "14.49",
+      "price_text": "4.99",
       "post_price_text": "ea.",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 3826.42,
-      "bottom": -2074.49,
-      "right": 4240.22,
-      "top": -1811.28,
-      "page": 3,
+      "left": 329.26,
+      "bottom": -2416.92,
+      "right": 562.7,
+      "top": -2165.13,
+      "page": 1,
       "item_categories": {
         "l1": {
           "confidence": null,
-          "category_name": "Food, Beverages & Tobacco",
-          "google_category_id": 319
+          "category_name": "Health & Beauty",
+          "google_category_id": 709
         },
         "l2": {
           "confidence": null,
-          "category_name": "Food Items",
-          "google_category_id": 342
+          "category_name": "Personal Care",
+          "google_category_id": 727
         },
         "l3": {
           "confidence": null,
-          "category_name": "Candy & Gum",
-          "google_category_id": 344
+          "category_name": "Oral Care",
+          "google_category_id": 739
         },
-        "l4": null,
+        "l4": {
+          "confidence": null,
+          "category_name": "Toothpaste",
+          "google_category_id": 3598
+        },
         "l5": null,
         "l6": null,
         "l7": null
       },
-      "flyer_id": 8214521,
+      "flyer_id": 8223070,
       "page_destination": null,
       "in_store_only": false,
       "item_type": 1,
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "Thrive",
+      "brand": "COLGATE | TOM'S | G-U-M",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24434695/aeae050a-d471-11f1-89f9-7a426c65061c/x_large"
+        "https://f.wishabi.net/page_pdf_images/24470731/9dfcc9ca-dbd9-11f1-afad-e6e692ff6827/x_large"
       ],
       "original_price": null,
       "hide_flyer_item_ttm_links_outside_validity": false,
