@@ -5,7 +5,7 @@
   "valid_from": "2026-12-04",
   "valid_to": "2026-12-10"
  },
- "generated_at": "2026-12-04T19:39:26+00:00",
+ "generated_at": "2026-12-05T19:04:53+00:00",
  "flyer_url": "https://www.guardian-ida-remedysrx.ca/en/flyer?storeCode=7063802&retailerId=guardian",
  "items": [
   {
@@ -142,7 +142,7 @@
    "image": "img/18.png"
   },
   {
-   "name": "L'OREAL Skin Care Products \u2014 Selected Types and Sizes",
+   "name": "VASELINE Selected products",
    "price": "25% OFF",
    "qualifier": "",
    "story": "",
@@ -170,8 +170,8 @@
    "image": "img/22.png"
   },
   {
-   "name": "TRESEMM\u00c9 or L'OREAL PARIS EXPERTISE \u2014 or HASK Hair Care Selected Types and Sizes",
-   "price": "$5.99",
+   "name": "NIZORAL \u2014 Anti-Dandruff Shampoo 120mL",
+   "price": "$13.99",
    "qualifier": "",
    "story": "",
    "image": "img/23.png"
@@ -233,7 +233,7 @@
    "image": "img/31.png"
   },
   {
-   "name": "NEUTROGENA Skin Care Products \u2014 Selected Types and Sizes",
+   "name": "L'OREAL Skin Care Products \u2014 Selected Types and Sizes",
    "price": "25% OFF",
    "qualifier": "",
    "story": "",

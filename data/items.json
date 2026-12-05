@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:39:26+00:00",
+  "generated_at": "2026-12-05T19:04:53+00:00",
   "publication": {
     "id": 8223070,
     "name": "Promotional Flyer 25 km",
@@ -203,13 +203,13 @@
       ]
     },
     {
-      "name": "L'OREAL Skin Care Products \u2014 Selected Types and Sizes",
+      "name": "VASELINE Selected products",
       "price": "25% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/b0139bca-dbd9-11f1-afad-e6e692ff6827/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24470752/9fa9f1b2-dbd9-11f1-a62e-beb066525790/x_large",
       "story": "",
       "brands": [
-        "L'oreal paris"
+        "Vaseline"
       ]
     },
     {
@@ -243,12 +243,14 @@
       ]
     },
     {
-      "name": "TRESEMM\u00c9 or L'OREAL PARIS EXPERTISE \u2014 or HASK Hair Care Selected Types and Sizes",
-      "price": "$5.99",
+      "name": "NIZORAL \u2014 Anti-Dandruff Shampoo 120mL",
+      "price": "$13.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/8485b13c-dbd9-11f1-afad-e6e692ff6827/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24470752/97d8f7da-dbd9-11f1-a62e-beb066525790/x_large",
       "story": "",
-      "brands": []
+      "brands": [
+        "Nizoral"
+      ]
     },
     {
       "name": "BETADINE \u2014 Sore Throat Gargle 240mL, Spray 50mL or Nasal Spray 20mL",
@@ -330,13 +332,13 @@
       "brands": []
     },
     {
-      "name": "NEUTROGENA Skin Care Products \u2014 Selected Types and Sizes",
+      "name": "L'OREAL Skin Care Products \u2014 Selected Types and Sizes",
       "price": "25% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/b0d09748-dbd9-11f1-afad-e6e692ff6827/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24470731/b0139bca-dbd9-11f1-afad-e6e692ff6827/x_large",
       "story": "",
       "brands": [
-        "Neutrogena"
+        "L'oreal paris"
       ]
     },
     {
