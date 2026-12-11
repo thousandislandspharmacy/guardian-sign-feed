@@ -1,364 +1,364 @@
 {
-  "generated_at": "2026-12-05T19:04:53+00:00",
+  "generated_at": "2026-12-11T03:58:43+00:00",
   "publication": {
-    "id": 8223070,
+    "id": 8229657,
     "name": "Promotional Flyer 25 km",
-    "valid_from": "2026-12-04",
-    "valid_to": "2026-12-10"
+    "valid_from": "2026-12-11",
+    "valid_to": "2026-12-17"
   },
   "items": [
     {
-      "name": "NOSH & CO. Chips \u2014 130g-140g",
-      "price": "$3.00",
-      "qualifier": "2/",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/b316f880-dbd9-11f1-afad-e6e692ff6827/x_large",
+      "name": "NOSH & CO Kettle Cooked Chips \u2014 142g",
+      "price": "$1.79",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/de789cbc-e0a3-11f1-ba13-66fd18672d0a/x_large",
       "story": "",
       "brands": [
         "Nosh & Co."
       ]
     },
     {
-      "name": "ALWAYS DISCREET \u2014 Incontinence Underwear or Pads Selected Types and Sizes",
-      "price": "$13.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/810704f2-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "",
-      "brands": [
-        "Always Discreet"
-      ]
-    },
-    {
-      "name": "BENYLIN, TYLENOL \u2014 Cough Syrup 100mL or Cold, Flu or Sinus Tablets or Caplets 20's",
-      "price": "$7.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/922d6cb2-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "",
-      "brands": []
-    },
-    {
-      "name": "ADVIL Tablets or Caplets 52's-72's or Liqui-Gels 40's-72's \u2014 Selected Types",
-      "price": "$12.49",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/ab3e8290-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "",
-      "brands": [
-        "Advil"
-      ]
-    },
-    {
-      "name": "3M NEXCARE OR POLYSPORIN OR Option+ \u2014 Bandages, 28g-30g, or Epsom Salts 4Kg Selected Types and Sizes",
-      "price": "20% OFF",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/ace3907c-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "",
-      "brands": [
-        "3M NEXCARE",
-        "POLYSPORIN",
-        "Option+"
-      ]
-    },
-    {
-      "name": "POLYSPORIN Cream, Ointment or Lotion \u2014 Selected Types and Sizes",
-      "price": "$9.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470736/815a326c-dbd9-11f1-b7ce-ee90834bd8f0/x_large",
-      "story": "",
-      "brands": [
-        "Polysporin"
-      ]
-    },
-    {
-      "name": "ONE A DAY, FLINTSTONES, SWISS or PEDIAVIT \u2014 Vitamins, Minerals, Gummies or Supplements Selected Types",
-      "price": "30% OFF",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/ac001d38-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "",
-      "brands": [
-        "One A Day"
-      ]
-    },
-    {
-      "name": "ENSURE | GLUCERNA \u2014 Nutritional Drinks Selected Types and Sizes",
-      "price": "$11.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/86ddaed0-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "",
-      "brands": [
-        "Ensure"
-      ]
-    },
-    {
-      "name": "Option+ Blue Shampoo \u2014 450mL Selected Types",
-      "price": "$3.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470737/873cb31c-dbd9-11f1-8351-a2a0b502bcaa/x_large",
-      "story": "Save up to $2.50",
-      "brands": [
-        "Option +"
-      ]
-    },
-    {
-      "name": "COLGATE, TOM'S OR G-U-M \u2014 Toothpaste, Manual Brushes, Mouthwash 500mL, EASY THREAD Floss or Toothbrush Selected Types and Sizes",
-      "price": "$4.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/9dfcc9ca-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "",
-      "brands": [
-        "COLGATE",
-        "TOM'S",
-        "G-U-M"
-      ]
-    },
-    {
-      "name": "Option+ Moisturizing Bubble Bath \u2014 1L",
-      "price": "$2.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470752/876d60f2-dbd9-11f1-a62e-beb066525790/x_large",
-      "story": "Save up to $1.80",
-      "brands": [
-        "Option+"
-      ]
-    },
-    {
-      "name": "DRYSOL \u2014 Antiperspirant 35mL-37.5mL Selected Types",
-      "price": "20% OFF",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470750/a09bf7aa-dbd9-11f1-8d09-7e0092e345e6/x_large",
-      "story": "",
-      "brands": [
-        "DRYSOL"
-      ]
-    },
-    {
-      "name": "Option+ Laxative Extra Strength Tablets 25mg \u2014 24's",
-      "price": "$4.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470752/86696a16-dbd9-11f1-a62e-beb066525790/x_large",
-      "story": "Save up to $3.80",
-      "brands": [
-        "Option +"
-      ]
-    },
-    {
-      "name": "DOVE, DOVE MEN+CARE \u2014 Selected body washes",
-      "price": "25% OFF",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470752/a1146cee-dbd9-11f1-a62e-beb066525790/x_large",
-      "story": "",
-      "brands": [
-        "Dove"
-      ]
-    },
-    {
-      "name": "Option+ Children's Acetaminophen Chewable Tablets \u2014 20's Selected Types",
-      "price": "$6.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470737/807e67d2-dbd9-11f1-8351-a2a0b502bcaa/x_large",
-      "story": "Save up to $4",
-      "brands": [
-        "Option+"
-      ]
-    },
-    {
-      "name": "BIOGAIA \u2014 ProTectis Probiotic Tablets 30's or Liquid 5mL-10mL",
-      "price": "20% OFF",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470752/8a8eb5d8-dbd9-11f1-a62e-beb066525790/x_large",
-      "story": "",
-      "brands": [
-        "BioGaia"
-      ]
-    },
-    {
-      "name": "Option+ \u2014 Naproxen Sodium Caplets 220mg 24's",
-      "price": "$3.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470736/8718e7ca-dbd9-11f1-b7ce-ee90834bd8f0/x_large",
-      "story": "COMPARE & SAVE $2",
-      "brands": [
-        "Option +"
-      ]
-    },
-    {
-      "name": "CASHMERE, PUREX, SPONGE TOWELS or BONTERRA \u2014 6-8 rolls Toilet Paper, or Paper Towel 3's Selected Types and Sizes",
-      "price": "$5.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/bfef34a0-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "",
-      "brands": [
-        "CASHMERE",
-        "PUREX",
-        "SPONGE TOWELS",
-        "BONTERRA"
-      ]
-    },
-    {
-      "name": "Option+ Cold & Flu-In-One Extra Strength Caplets \u2014 24's",
-      "price": "$8.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470739/9aaf1e58-dbd9-11f1-85a6-9eb2c0580262/x_large",
-      "story": "Save up to $4.30",
-      "brands": [
-        "Option +"
-      ]
-    },
-    {
-      "name": "VASELINE Selected products",
-      "price": "25% OFF",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470752/9fa9f1b2-dbd9-11f1-a62e-beb066525790/x_large",
-      "story": "",
-      "brands": [
-        "Vaseline"
-      ]
-    },
-    {
-      "name": "Option+ Fibre Laxative \u2014 72 Doses",
+      "name": "TENA Incontinence Briefs, Underwear or Pads \u2014 Selected Types and Sizes",
       "price": "$14.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470737/8a6da668-dbd9-11f1-8351-a2a0b502bcaa/x_large",
-      "story": "Save up to $7",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/db6ddfd2-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "Tena"
+      ]
+    },
+    {
+      "name": "Option+ \u2014 Incontinence Underwear Selected Types and Sizes",
+      "price": "$11.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505139/a9ead56e-e0a3-11f1-84aa-063f73216aa7/x_large",
+      "story": "Save up to $4.50",
+      "brands": [
+        "Option+"
+      ]
+    },
+    {
+      "name": "TYLENOL Arthritis or Muscle & Body Pain Relief \u2014 72's-100's Selected Types",
+      "price": "$13.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505151/abd96066-e0a3-11f1-8a19-767377e63779/x_large",
+      "story": "",
+      "brands": [
+        "Tylenol"
+      ]
+    },
+    {
+      "name": "TYLENOL or Option+ \u2014 TYLENOL Extra Strength Pain Relief Tablets, Caplets 40's-200's or Option+ Muscle & Back Pain Platinum Relief 60's Selected Types",
+      "price": "$16.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/e61a0956-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "Tylenol"
+      ]
+    },
+    {
+      "name": "BURT'S BEES Acne Care & BAND-AID Hydro Seal Acne Patches \u2014 Selected Types and Sizes",
+      "price": "20% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505149/a0e6e67e-e0a3-11f1-8879-3a94411488b9/x_large",
+      "story": "",
+      "brands": [
+        "Burt's Bees"
+      ]
+    },
+    {
+      "name": "WEBBER NATURALS Vitamins, Gummies, Minerals or Suplements \u2014 Selected Types",
+      "price": "30% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/d9f1900e-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "webber naturals"
+      ]
+    },
+    {
+      "name": "BOOST \u2014 CARBSMART, PLUS CALORIES or HIGH PROTEIN Nutritional Supplement Shakes Selected Types and Sizes",
+      "price": "$12.49",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/dce55822-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "Boost"
+      ]
+    },
+    {
+      "name": "Option+ \u2014 Probiotics 25 Billion Strains Vegetarian Capsules 15's",
+      "price": "$12.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505139/aafe8496-e0a3-11f1-84aa-063f73216aa7/x_large",
+      "story": "Save up to $8",
+      "brands": [
+        "Option+"
+      ]
+    },
+    {
+      "name": "REACH, PLACKERS or STERIPOD \u2014 Toothbrushes, Flossers or Toothbrush Protectors Selected Types",
+      "price": "25% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505149/be620c74-e0a3-11f1-8879-3a94411488b9/x_large",
+      "story": "",
+      "brands": [
+        "REACH",
+        "PLACKERS",
+        "STERIPOD"
+      ]
+    },
+    {
+      "name": "Option+ \u2014 Option+ Stool Softener Docusate Sodium 100mg Capsules 100's",
+      "price": "$9.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505151/a694e77e-e0a3-11f1-8a19-767377e63779/x_large",
+      "story": "Save up to $5",
+      "brands": [
+        "Option+"
+      ]
+    },
+    {
+      "name": "SECRET or OLD SPICE \u2014 High Endurance Antiperspirant/ Deodorant or Sprays Selected Types and Sizes",
+      "price": "$3.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/c42985a6-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "SECRET",
+        "OLD SPICE"
+      ]
+    },
+    {
+      "name": "Option+ \u2014 Probiotic Infantis 1 Billion CFU Capsules 30's",
+      "price": "$19.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505151/c72c7204-e0a3-11f1-8a19-767377e63779/x_large",
+      "story": "Save up to $9",
+      "brands": [
+        "Option+"
+      ]
+    },
+    {
+      "name": "GILLETTE, VENUS, KING C GILLETTE & Joy Shave Grooming Products \u2014 Selected Types and Sizes",
+      "price": "30% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/aef027d0-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "Gillette"
+      ]
+    },
+    {
+      "name": "Option+ \u2014 Blood Pressure Monitors Selected Types",
+      "price": "30% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505151/a79ef1f0-e0a3-11f1-8a19-767377e63779/x_large",
+      "story": "",
+      "brands": [
+        "Option+"
+      ]
+    },
+    {
+      "name": "LAX-A-DAY or LAX-A-SENNA \u2014 Laxatives Selected Types and Sizes",
+      "price": "25% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/a7cd293a-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "LAX-A-DAY",
+        "LAX-A-SENNA"
+      ]
+    },
+    {
+      "name": "Option+ \u2014 Bath Epsom Salts 2kg Selected Types",
+      "price": "$8.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505151/a87c77c8-e0a3-11f1-8a19-767377e63779/x_large",
+      "story": "Save up to $3.80",
+      "brands": [
+        "Option+"
+      ]
+    },
+    {
+      "name": "BOUNTY or CHARMIN \u2014 Paper Towels 3 Rolls or Bathroom Tissue Triple 8 Rolls",
+      "price": "$5.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/b67c033e-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "BOUNTY",
+        "CHARMIN"
+      ]
+    },
+    {
+      "name": "Option+ \u2014 Cold + Sinus Caplets 10's",
+      "price": "$4.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505139/a973baec-e0a3-11f1-84aa-063f73216aa7/x_large",
+      "story": "Save up to $1.30",
+      "brands": [
+        "Option+"
+      ]
+    },
+    {
+      "name": "AVEENO \u2014 Face and Skin Care Selected Types",
+      "price": "30% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/ad88d7de-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "story": "",
+      "brands": [
+        "Aveeno"
+      ]
+    },
+    {
+      "name": "Option+ Bandages \u2014 Selected Types and Sizes",
+      "price": "20% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505139/acd7127e-e0a3-11f1-84aa-063f73216aa7/x_large",
+      "story": "Save up to $3",
       "brands": [
         "Option +"
       ]
     },
     {
-      "name": "LAURA SECORD \u2014 Santa Bowl with Chocolate",
-      "price": "$18.99",
+      "name": "SWEET WORKSHOP Candy Canes \u2014 144g",
+      "price": "$2.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470748/8b145850-dbd9-11f1-a661-b222a9b47631/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505141/a2d78182-e0a3-11f1-bb91-2a6cec41059f/x_large",
       "story": "",
       "brands": [
-        "Laura Secord"
+        "Sweet Workshop"
       ]
     },
     {
-      "name": "DR. SCHOLL'S \u2014 Foot Care Products Selected Types and Sizes",
+      "name": "MICATIN or TINACTIN \u2014 Foot Care Products Selected Types",
       "price": "30% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/92f6bfd6-dbd9-11f1-afad-e6e692ff6827/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505139/a23019d8-e0a3-11f1-84aa-063f73216aa7/x_large",
       "story": "",
       "brands": [
-        "Dr Scholls"
+        "MICATIN",
+        "TINACTIN"
       ]
     },
     {
-      "name": "NIZORAL \u2014 Anti-Dandruff Shampoo 120mL",
-      "price": "$13.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470752/97d8f7da-dbd9-11f1-a62e-beb066525790/x_large",
-      "story": "",
-      "brands": [
-        "Nizoral"
-      ]
-    },
-    {
-      "name": "BETADINE \u2014 Sore Throat Gargle 240mL, Spray 50mL or Nasal Spray 20mL",
+      "name": "GARNIER \u2014 Assorted Hair Styling Products \u2014 Selected Types",
       "price": "25% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470752/89cf4518-dbd9-11f1-a62e-beb066525790/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/b1cdc840-e0a3-11f1-ba13-66fd18672d0a/x_large",
       "story": "",
       "brands": [
-        "betadine"
+        "Garnier"
       ]
     },
     {
-      "name": "VICKS \u2014 VapoInhaler Nasal Decongestant 0.20mL",
-      "price": "$4.99",
+      "name": "BENTASIL \u2014 Sugar Free Cough and Throat Lozenges 20's Selected Types",
+      "price": "$3.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470736/8250a7aa-dbd9-11f1-b7ce-ee90834bd8f0/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505139/9e812a5c-e0a3-11f1-84aa-063f73216aa7/x_large",
+      "story": "",
+      "brands": [
+        "BENTASIL"
+      ]
+    },
+    {
+      "name": "FLONASE \u2014 FLONASE Allergy Relief Nasal Spray 60 Doses",
+      "price": "$15.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505151/a33a13e2-e0a3-11f1-8a19-767377e63779/x_large",
+      "story": "",
+      "brands": [
+        "Flonase"
+      ]
+    },
+    {
+      "name": "VICKS \u2014 VAPORUB Nasal Decongestant Ointment 57mL Selected Types",
+      "price": "$6.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505139/abf3663c-e0a3-11f1-84aa-063f73216aa7/x_large",
       "story": "",
       "brands": [
         "Vicks"
       ]
     },
     {
-      "name": "Women Brushed Scarf",
-      "price": "25% OFF",
+      "name": "savvy Batteries \u2014 2's-8's",
+      "price": "30% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470746/87a2754e-dbd9-11f1-b243-16d10430eed0/x_large",
-      "story": "",
-      "brands": []
-    },
-    {
-      "name": "L'OR\u00c9AL PARIS \u2014 COLOUR RICHE or GLOW PARADISE or INFALLIBLE Lip Cosmetics Selected Types and Shades",
-      "price": "$13.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470750/8e7abc50-dbd9-11f1-8d09-7e0092e345e6/x_large",
-      "story": "Save up to $5.50",
-      "brands": [
-        "L'oreal paris"
-      ]
-    },
-    {
-      "name": "LISTERINE \u2014 Selected Types Mouthwash Rest of week $5.99",
-      "price": "$4.99",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/8a2266a8-dbd9-11f1-afad-e6e692ff6827/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505151/b621d81e-e0a3-11f1-8a19-767377e63779/x_large",
       "story": "",
       "brands": [
-        "Listerine"
+        "savvy"
       ]
     },
     {
-      "name": "FINESSE OR LADY SPEED STICK \u2014 Shampoo or Antiperspirant/Deodorant Selected Types and Sizes",
-      "price": "$1.99",
+      "name": "MAYBELLINE \u2014 SLIM BROW, EXPRESS BROW DUO or BROW FAST SCULPT Brow Products Selected Types and Shades",
+      "price": "$10.49",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/87a42826-dbd9-11f1-afad-e6e692ff6827/x_large",
-      "story": "Rest of week $3.99",
+      "image": "https://f.wishabi.net/page_pdf_images/24505149/b8de4a42-e0a3-11f1-8879-3a94411488b9/x_large",
+      "story": "Save up to $7",
       "brands": [
-        "FINESSE",
-        "LADY SPEED STICK"
+        "Maybelline"
       ]
     },
     {
-      "name": "EDGE, SKINTIMATE, GILLETTE \u2014 Shave Gel 198g Shave Creams or Gels Selected Types",
+      "name": "DENTEK\u2122 \u2014 DENTEK Oral Care Products \u2014 DENTA RINSE Mouthwash, Dry Mouth Spray, Mints or Peroxide Mouthwash Selected Types and Sizes",
       "price": "20% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470750/8cc4f47a-dbd9-11f1-8d09-7e0092e345e6/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505149/9e446fea-e0a3-11f1-8879-3a94411488b9/x_large",
       "story": "",
       "brands": [
-        "EDGE",
-        "SKINTIMATE",
-        "GILLETTE"
+        "DenTek\u2122"
       ]
     },
     {
-      "name": "SUMMER'S EVE, REPHRESH \u2014 Feminine Hygiene or Vaginal Gel or Probiotic Supplement Selected Types and Sizes",
-      "price": "15% OFF",
+      "name": "DOVE \u2014 Dry Spray Antiperspirant or Deodorant 107g-113g Selected Types and Sizes",
+      "price": "$7.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470739/97701dfa-dbd9-11f1-85a6-9eb2c0580262/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505149/a34f4302-e0a3-11f1-8879-3a94411488b9/x_large",
+      "story": "",
+      "brands": [
+        "Dove"
+      ]
+    },
+    {
+      "name": "SCHICK INTUITION Shave Holiday Gift Sets",
+      "price": "20% OFF",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_pdf_images/24505144/aa22dca2-e0a3-11f1-b1c1-263f95d1c0c8/x_large",
+      "story": "",
+      "brands": [
+        "Schick"
+      ]
+    },
+    {
+      "name": "Men's Memory Foam Slippers, Corduroy, Microfibre or Slide Styles \u2014 Selected Types and Sizes",
+      "price": "$12.99",
+      "qualifier": "",
+      "image": "https://f.wishabi.net/page_items/440627400/1794796247/extra_large.jpg",
       "story": "",
       "brands": []
     },
     {
-      "name": "L'OREAL Skin Care Products \u2014 Selected Types and Sizes",
+      "name": "DIVA \u2014 Cleanser, Moisturizer, Refresher or Lubricator 50mL-150mL",
       "price": "25% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470731/b0139bca-dbd9-11f1-afad-e6e692ff6827/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505139/a13727a6-e0a3-11f1-84aa-063f73216aa7/x_large",
       "story": "",
       "brands": [
-        "L'oreal paris"
+        "DIVA"
       ]
     },
     {
-      "name": "CELLA'S SQUARES \u2014 Milk Chocolate Cherry 150g",
-      "price": "$5.99",
+      "name": "TIC-TAC \u2014 Mints 29g",
+      "price": "$1.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470748/8c075c30-dbd9-11f1-a661-b222a9b47631/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505141/a10cc466-e0a3-11f1-bb91-2a6cec41059f/x_large",
       "story": "",
       "brands": [
-        "CELLA's"
-      ]
-    },
-    {
-      "name": "PROFOOT \u2014 Foot Care Products Selected Types and Sizes",
-      "price": "25% OFF",
-      "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24470752/a9b57384-dbd9-11f1-a62e-beb066525790/x_large",
-      "story": "",
-      "brands": [
-        "Profoot"
+        "Tic Tac"
       ]
     }
   ]

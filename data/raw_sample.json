@@ -66,102 +66,35 @@
   ],
   "first_two_products": [
     {
-      "id": 1053064592,
-      "name": "Option+ Laxative Extra Strength Tablets 25mg",
-      "sale_story": "Save up to $3.80",
-      "sku": null,
-      "description": "24's",
-      "disclaimer_text": null,
-      "valid_from_timestamp": "2026-12-04T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-10T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24470752/86696a16-dbd9-11f1-a62e-beb066525790/x_large",
-      "custom_id_field_1": null,
-      "custom_id_field_2": null,
-      "custom_id_field_3": null,
-      "custom_id_field_4": null,
-      "custom_id_field_5": null,
-      "custom_id_field_6": null,
-      "valid_from": "2026-12-04",
-      "valid_to": "2026-12-10",
-      "categories": [
-        "Health & Wellness"
-      ],
-      "pre_price_text": "",
-      "price_text": "4.99",
-      "post_price_text": "ea.",
-      "hosted_coupon_image": null,
-      "hide_brand_in_pop": false,
-      "left": 16238.0,
-      "bottom": -633.45,
-      "right": 16471.6,
-      "top": -377.8,
-      "page": 10,
-      "item_categories": {
-        "l1": {
-          "confidence": null,
-          "category_name": "Health & Beauty",
-          "google_category_id": 709
-        },
-        "l2": {
-          "confidence": null,
-          "category_name": "Health Care",
-          "google_category_id": 710
-        },
-        "l3": {
-          "confidence": null,
-          "category_name": "Medicine & Drugs",
-          "google_category_id": 719
-        },
-        "l4": null,
-        "l5": null,
-        "l6": null,
-        "l7": null
-      },
-      "flyer_id": 8223070,
-      "page_destination": null,
-      "in_store_only": false,
-      "item_type": 1,
-      "average_rating": null,
-      "web_commission_url": null,
-      "item_web_url": null,
-      "brand": "Option +",
-      "images": [
-        "https://f.wishabi.net/page_pdf_images/24470752/86696a16-dbd9-11f1-a62e-beb066525790/x_large"
-      ],
-      "original_price": "7.99",
-      "hide_flyer_item_ttm_links_outside_validity": false,
-      "sub_items": []
-    },
-    {
-      "id": 1053064093,
-      "name": "COLGATE, TOM'S OR G-U-M",
+      "id": 1054541301,
+      "name": "SECRET or OLD SPICE",
       "sale_story": null,
       "sku": null,
-      "description": "Toothpaste, Manual Brushes, Mouthwash 500mL, EASY THREAD Floss or Toothbrush Selected Types and Sizes",
+      "description": "High Endurance Antiperspirant/ Deodorant or Sprays\n\nSelected Types and Sizes",
       "disclaimer_text": null,
-      "valid_from_timestamp": "2026-12-04T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-10T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24470731/9dfcc9ca-dbd9-11f1-afad-e6e692ff6827/x_large",
+      "valid_from_timestamp": "2026-12-11T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-17T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24505134/c42985a6-e0a3-11f1-ba13-66fd18672d0a/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
       "custom_id_field_4": null,
       "custom_id_field_5": null,
       "custom_id_field_6": null,
-      "valid_from": "2026-12-04",
-      "valid_to": "2026-12-10",
+      "valid_from": "2026-12-11",
+      "valid_to": "2026-12-17",
       "categories": [
         "Health & Wellness"
       ],
       "pre_price_text": "",
-      "price_text": "4.99",
+      "price_text": "3.99",
       "post_price_text": "ea.",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 329.26,
-      "bottom": -2416.92,
-      "right": 562.7,
-      "top": -2165.13,
+      "left": 522.57,
+      "bottom": -2413.66,
+      "right": 772.1,
+      "top": -2160.73,
       "page": 1,
       "item_categories": {
         "l1": {
@@ -176,28 +109,95 @@
         },
         "l3": {
           "confidence": null,
-          "category_name": "Oral Care",
-          "google_category_id": 739
+          "category_name": "Deodorant & Anti-Perspirant",
+          "google_category_id": 732
         },
-        "l4": {
-          "confidence": null,
-          "category_name": "Toothpaste",
-          "google_category_id": 3598
-        },
+        "l4": null,
         "l5": null,
         "l6": null,
         "l7": null
       },
-      "flyer_id": 8223070,
+      "flyer_id": 8229657,
       "page_destination": null,
       "in_store_only": false,
       "item_type": 1,
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "COLGATE | TOM'S | G-U-M",
+      "brand": "SECRET | OLD SPICE",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24470731/9dfcc9ca-dbd9-11f1-afad-e6e692ff6827/x_large"
+        "https://f.wishabi.net/page_pdf_images/24505134/c42985a6-e0a3-11f1-ba13-66fd18672d0a/x_large"
+      ],
+      "original_price": null,
+      "hide_flyer_item_ttm_links_outside_validity": false,
+      "sub_items": []
+    },
+    {
+      "id": 1054541381,
+      "name": "KOTEX",
+      "sale_story": null,
+      "sku": null,
+      "description": "Pads, Liners or Tampons Selected Types and Sizes",
+      "disclaimer_text": null,
+      "valid_from_timestamp": "2026-12-11T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-17T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24505134/d4376cb0-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "custom_id_field_1": null,
+      "custom_id_field_2": null,
+      "custom_id_field_3": null,
+      "custom_id_field_4": null,
+      "custom_id_field_5": null,
+      "custom_id_field_6": null,
+      "valid_from": "2026-12-11",
+      "valid_to": "2026-12-17",
+      "categories": [
+        "Beauty"
+      ],
+      "pre_price_text": "",
+      "price_text": "5.99",
+      "post_price_text": "ea.",
+      "hosted_coupon_image": null,
+      "hide_brand_in_pop": false,
+      "left": 757.6,
+      "bottom": -1132.04,
+      "right": 1003.44,
+      "top": -925.72,
+      "page": 1,
+      "item_categories": {
+        "l1": {
+          "confidence": null,
+          "category_name": "Health & Beauty",
+          "google_category_id": 709
+        },
+        "l2": {
+          "confidence": null,
+          "category_name": "Personal Care",
+          "google_category_id": 727
+        },
+        "l3": {
+          "confidence": null,
+          "category_name": "Feminine Sanitary Supplies",
+          "google_category_id": 735
+        },
+        "l4": {
+          "confidence": null,
+          "category_name": "Tampons",
+          "google_category_id": 3542
+        },
+        "l5": null,
+        "l6": null,
+        "l7": null
+      },
+      "flyer_id": 8229657,
+      "page_destination": null,
+      "in_store_only": false,
+      "item_type": 1,
+      "average_rating": null,
+      "web_commission_url": null,
+      "item_web_url": null,
+      "brand": "Kotex",
+      "images": [
+        "https://f.wishabi.net/page_pdf_images/24505134/d4376cb0-e0a3-11f1-ba13-66fd18672d0a/x_large"
       ],
       "original_price": null,
       "hide_flyer_item_ttm_links_outside_validity": false,
