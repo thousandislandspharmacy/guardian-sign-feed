@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:58:43+00:00",
+  "generated_at": "2026-12-12T00:57:50+00:00",
   "publication": {
     "id": 8229657,
     "name": "Promotional Flyer 25 km",
@@ -223,13 +223,14 @@
       ]
     },
     {
-      "name": "SWEET WORKSHOP Candy Canes \u2014 144g",
-      "price": "$2.99",
+      "name": "FERRERO ROCHER or RAFFAELLO \u2014 Bag 80g-100g",
+      "price": "$5.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24505141/a2d78182-e0a3-11f1-bb91-2a6cec41059f/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505141/a5666f80-e0a3-11f1-bb91-2a6cec41059f/x_large",
       "story": "",
       "brands": [
-        "Sweet Workshop"
+        "FERRERO ROCHER",
+        "RAFFAELLO"
       ]
     },
     {
@@ -254,13 +255,13 @@
       ]
     },
     {
-      "name": "BENTASIL \u2014 Sugar Free Cough and Throat Lozenges 20's Selected Types",
-      "price": "$3.99",
+      "name": "ROBITUSSIN \u2014 Cough Syrup 230mL-250mL Selected Types",
+      "price": "$11.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24505139/9e812a5c-e0a3-11f1-84aa-063f73216aa7/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/ce68a42a-e0a3-11f1-ba13-66fd18672d0a/x_large",
       "story": "",
       "brands": [
-        "BENTASIL"
+        "Robitussin"
       ]
     },
     {
@@ -324,13 +325,13 @@
       ]
     },
     {
-      "name": "SCHICK INTUITION Shave Holiday Gift Sets",
+      "name": "PARISSA Hair Removal or JOLEN Cr\u00e8me Bleach Products \u2014 Selected Types and Sizes",
       "price": "20% OFF",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24505144/aa22dca2-e0a3-11f1-b1c1-263f95d1c0c8/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505149/a03f6e44-e0a3-11f1-8879-3a94411488b9/x_large",
       "story": "",
       "brands": [
-        "Schick"
+        "PARISSA"
       ]
     },
     {
@@ -352,13 +353,13 @@
       ]
     },
     {
-      "name": "TIC-TAC \u2014 Mints 29g",
-      "price": "$1.99",
+      "name": "TOBLERONE \u2014 TOBLERONE Chocolate Bar 360g",
+      "price": "$12.99",
       "qualifier": "",
-      "image": "https://f.wishabi.net/page_pdf_images/24505141/a10cc466-e0a3-11f1-bb91-2a6cec41059f/x_large",
+      "image": "https://f.wishabi.net/page_pdf_images/24505134/f7aeb1d0-e0a3-11f1-ba13-66fd18672d0a/x_large",
       "story": "",
       "brands": [
-        "Tic Tac"
+        "Toblerone"
       ]
     }
   ]

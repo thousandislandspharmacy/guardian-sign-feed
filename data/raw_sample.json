@@ -66,15 +66,68 @@
   ],
   "first_two_products": [
     {
-      "id": 1054541301,
-      "name": "SECRET or OLD SPICE",
+      "id": 1060981392,
+      "name": "Now's the time to make us your pharmacy",
       "sale_story": null,
       "sku": null,
-      "description": "High Endurance Antiperspirant/ Deodorant or Sprays\n\nSelected Types and Sizes",
+      "description": null,
       "disclaimer_text": null,
       "valid_from_timestamp": "2026-12-11T00:00:00-05:00",
       "valid_to_timestamp": "2026-12-17T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24505134/c42985a6-e0a3-11f1-ba13-66fd18672d0a/x_large",
+      "image_url": "https://f.wishabi.net/page_items/443627909/1797034479/extra_large.jpg",
+      "custom_id_field_1": null,
+      "custom_id_field_2": null,
+      "custom_id_field_3": null,
+      "custom_id_field_4": null,
+      "custom_id_field_5": null,
+      "custom_id_field_6": null,
+      "valid_from": "2026-12-11",
+      "valid_to": "2026-12-17",
+      "categories": [],
+      "pre_price_text": "",
+      "price_text": "",
+      "post_price_text": "",
+      "hosted_coupon_image": null,
+      "hide_brand_in_pop": false,
+      "left": 15766.4,
+      "bottom": -2545.78,
+      "right": 17423.6,
+      "top": -29.59,
+      "page": 11,
+      "item_categories": {
+        "l1": null,
+        "l2": null,
+        "l3": null,
+        "l4": null,
+        "l5": null,
+        "l6": null,
+        "l7": null
+      },
+      "flyer_id": 8229657,
+      "page_destination": null,
+      "in_store_only": false,
+      "item_type": 5,
+      "average_rating": null,
+      "web_commission_url": "https://www.guardian-ida-remedysrx.ca/en/prescription-transfer?utm_source=eflyer&utm_medium=paid&utm_campaign=flipp&utm_content=rxtransfer",
+      "item_web_url": "https://www.guardian-ida-remedysrx.ca/en/prescription-transfer?utm_source=eflyer&utm_medium=paid&utm_campaign=flipp&utm_content=rxtransfer",
+      "brand": "",
+      "images": [
+        "https://f.wishabi.net/page_items/443627909/1797034479/extra_large.jpg"
+      ],
+      "original_price": null,
+      "hide_flyer_item_ttm_links_outside_validity": false,
+      "sub_items": []
+    },
+    {
+      "id": 1054541412,
+      "name": "CLEARBLUE or Option+",
+      "sale_story": "15% OFF*",
+      "sku": null,
+      "description": "Pregnancy\nVisual or Digital\n2-3 Tests or\nPregnancy or\nOvulation Test\nSelected Types",
+      "disclaimer_text": "Our regular retail price",
+      "valid_from_timestamp": "2026-12-11T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-17T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24505139/a0bd814e-e0a3-11f1-84aa-063f73216aa7/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
@@ -87,15 +140,15 @@
         "Health & Wellness"
       ],
       "pre_price_text": "",
-      "price_text": "3.99",
-      "post_price_text": "ea.",
+      "price_text": "",
+      "post_price_text": "",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 522.57,
-      "bottom": -2413.66,
-      "right": 772.1,
-      "top": -2160.73,
-      "page": 1,
+      "left": 1060.48,
+      "bottom": -1120.89,
+      "right": 1392.18,
+      "top": -869.26,
+      "page": 2,
       "item_categories": {
         "l1": {
           "confidence": null,
@@ -104,13 +157,13 @@
         },
         "l2": {
           "confidence": null,
-          "category_name": "Personal Care",
-          "google_category_id": 727
+          "category_name": "Health Care",
+          "google_category_id": 710
         },
         "l3": {
           "confidence": null,
-          "category_name": "Deodorant & Anti-Perspirant",
-          "google_category_id": 732
+          "category_name": "Pregnancy Tests",
+          "google_category_id": 722
         },
         "l4": null,
         "l5": null,
@@ -124,80 +177,9 @@
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "SECRET | OLD SPICE",
+      "brand": "CLEARBLUE | Option+",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24505134/c42985a6-e0a3-11f1-ba13-66fd18672d0a/x_large"
-      ],
-      "original_price": null,
-      "hide_flyer_item_ttm_links_outside_validity": false,
-      "sub_items": []
-    },
-    {
-      "id": 1054541381,
-      "name": "KOTEX",
-      "sale_story": null,
-      "sku": null,
-      "description": "Pads, Liners or Tampons Selected Types and Sizes",
-      "disclaimer_text": null,
-      "valid_from_timestamp": "2026-12-11T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-17T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24505134/d4376cb0-e0a3-11f1-ba13-66fd18672d0a/x_large",
-      "custom_id_field_1": null,
-      "custom_id_field_2": null,
-      "custom_id_field_3": null,
-      "custom_id_field_4": null,
-      "custom_id_field_5": null,
-      "custom_id_field_6": null,
-      "valid_from": "2026-12-11",
-      "valid_to": "2026-12-17",
-      "categories": [
-        "Beauty"
-      ],
-      "pre_price_text": "",
-      "price_text": "5.99",
-      "post_price_text": "ea.",
-      "hosted_coupon_image": null,
-      "hide_brand_in_pop": false,
-      "left": 757.6,
-      "bottom": -1132.04,
-      "right": 1003.44,
-      "top": -925.72,
-      "page": 1,
-      "item_categories": {
-        "l1": {
-          "confidence": null,
-          "category_name": "Health & Beauty",
-          "google_category_id": 709
-        },
-        "l2": {
-          "confidence": null,
-          "category_name": "Personal Care",
-          "google_category_id": 727
-        },
-        "l3": {
-          "confidence": null,
-          "category_name": "Feminine Sanitary Supplies",
-          "google_category_id": 735
-        },
-        "l4": {
-          "confidence": null,
-          "category_name": "Tampons",
-          "google_category_id": 3542
-        },
-        "l5": null,
-        "l6": null,
-        "l7": null
-      },
-      "flyer_id": 8229657,
-      "page_destination": null,
-      "in_store_only": false,
-      "item_type": 1,
-      "average_rating": null,
-      "web_commission_url": null,
-      "item_web_url": null,
-      "brand": "Kotex",
-      "images": [
-        "https://f.wishabi.net/page_pdf_images/24505134/d4376cb0-e0a3-11f1-ba13-66fd18672d0a/x_large"
+        "https://f.wishabi.net/page_pdf_images/24505139/a0bd814e-e0a3-11f1-84aa-063f73216aa7/x_large"
       ],
       "original_price": null,
       "hide_flyer_item_ttm_links_outside_validity": false,
