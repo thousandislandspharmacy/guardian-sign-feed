@@ -43,6 +43,11 @@ VALID_TO_KEYS = ["valid_to", "available_to", "end_date"]
 
 # "40% OFF*" deals ship with an empty price field; the story IS the price.
 PERCENT_OFF_RE = re.compile(r"(\d{1,2})\s*%\s*off", re.I)
+# Front-page weekend specials: valid Fri-Sun, then "Rest of week $12.49".
+REST_OF_WEEK_RE = re.compile(
+    r"\s*rest of (?:the )?week\s*:?\s*"
+    r"(\d{1,2}\s*%\s*off|\d+\s*/\s*\$?\d+(?:\.\d{1,2})?|\$?\d+(?:\.\d{1,2})?)",
+    re.I)
 DISCLAIMER_RE = re.compile(r"\*+\s*(our regular retail price)?", re.I)
 
 
@@ -194,6 +199,35 @@ def _brand_in(brand, name):
     if len(key) > 4 and key.endswith("s") and key[:-1] in hay:
         return True
     return len(words) > 1 and _alnum(words[0]) in hay
+
+
+def for_today(item, today):
+    """The deal as it stands today, or None if it isn't on today.
+
+    An item can expire before its flyer does. Its rest-of-week price sits in
+    disclaimer_text or description; the sign once showed the weekend price
+    for Ensure ($11.99) all week while the store charged $12.49.
+    """
+    start = parse_date(pick(item, VALID_FROM_KEYS))
+    end = parse_date(pick(item, VALID_TO_KEYS))
+    if start and today < start:
+        return None
+    if not end or today <= end:
+        return item
+    match = None
+    for key in ("disclaimer_text", "description"):
+        match = match or REST_OF_WEEK_RE.search(str(item.get(key) or ""))
+    # A "2 for" qualifier may not apply to the later price: don't guess.
+    if not match or str(item.get("pre_price_text") or "").strip():
+        return None
+    item = dict(item)
+    item["description"] = REST_OF_WEEK_RE.sub(
+        "", str(item.get("description") or "")).strip()
+    for key in PRICE_TEXT_KEYS + PRICE_NUM_KEYS + ["sale_story"]:
+        item.pop(key, None)
+    price = " ".join(match.group(1).split())
+    item["sale_story" if "%" in price else "price_text"] = price.lstrip("$")
+    return item
 
 
 def keep(item, cfg):
@@ -406,7 +440,8 @@ def main():
         "first_two_products": products[:2],
     }, indent=2, default=str) + "\n", encoding="utf-8")
 
-    normalized = [n for n in (keep(p, cfg) for p in products) if n]
+    current = [p for p in (for_today(p, today) for p in products) if p]
+    normalized = [n for n in (keep(p, cfg) for p in current) if n]
     if not normalized:
         die("Publication found but zero items survived filtering. "
             "Send data/raw_sample.json to Claude -- likely a field-name mismatch.", 1)

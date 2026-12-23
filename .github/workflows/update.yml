@@ -6,14 +6,14 @@ on:
     # 8am Eastern, so Friday gets an EARLY flip at 08:00 UTC (4am EDT /
     # 3am EST) -- the scrape step below then retries every 20 min until
     # Flipp posts the new flyer. 11:00 UTC Friday is the backup flip,
-    # Saturday self-heals a late post or a failed Friday, Thursday is a
-    # freshness pass. GitHub fires crons late sometimes (hours, on bad
+    # the daily 11:00 run self-heals a late post or a failed Friday. Monday
+    # also gets an EARLY run: weekend specials end Sunday night and switch
+    # to their "rest of week" price. GitHub fires crons late sometimes (hours, on bad
     # days) -- that's fine, any successful run publishes whatever flyer
     # is valid that day.
     - cron: "0 8 * * 5"
-    - cron: "0 11 * * 5"
-    - cron: "0 11 * * 6"
-    - cron: "0 11 * * 4"
+    - cron: "0 8 * * 1"
+    - cron: "0 11 * * *"
   workflow_dispatch: {}
 
 permissions:
