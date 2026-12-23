@@ -230,6 +230,26 @@ def for_today(item, today):
     return item
 
 
+def keep_with_switch(item, cfg, today, flyer_end):
+    """keep(), plus what the deal becomes if it ends before the flyer does.
+
+    `until` is the exact end time and `after` the fields that change (None =
+    the slide just comes off). The sign switches by itself at that moment, so
+    a late or dropped GitHub cron can't leave a finished price up.
+    """
+    current = for_today(item, today)
+    entry = keep(current, cfg) if current else None
+    end = parse_date(pick(item, VALID_TO_KEYS))
+    if not entry or not end or not flyer_end or not today <= end < flyer_end:
+        return entry
+    entry["until"] = str(item.get("valid_to_timestamp") or f"{end}T23:59:59-05:00")
+    later = for_today(item, end + datetime.timedelta(days=1))
+    later = keep(later, cfg) if later else None
+    entry["after"] = later and {k: later[k] for k in
+                                ("name", "price", "qualifier", "story")}
+    return entry
+
+
 def keep(item, cfg):
     name = pick(item, NAME_KEYS)
     if not name:
@@ -440,8 +460,9 @@ def main():
         "first_two_products": products[:2],
     }, indent=2, default=str) + "\n", encoding="utf-8")
 
-    current = [p for p in (for_today(p, today) for p in products) if p]
-    normalized = [n for n in (keep(p, cfg) for p in current) if n]
+    flyer_end = parse_date(pick(pub, VALID_TO_KEYS))
+    normalized = [n for n in (keep_with_switch(p, cfg, today, flyer_end)
+                              for p in products) if n]
     if not normalized:
         die("Publication found but zero items survived filtering. "
             "Send data/raw_sample.json to Claude -- likely a field-name mismatch.", 1)

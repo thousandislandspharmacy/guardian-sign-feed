@@ -58,7 +58,11 @@
     let n = 0;
     for (const s of slides) {
       n += 1;
-      const kind = s.querySelector('.tline, .brow') ? 'deal' : 'evergreen';
+      let kind = s.querySelector('.tline, .brow') ? 'deal' : 'evergreen';
+      const when = ms => new Date(Number(ms)).toLocaleString('en-CA',
+        {weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+      if (s.dataset.until) kind += ' · ends ' + when(s.dataset.until);
+      if (s.dataset.from) kind += ' · starts ' + when(s.dataset.from);
       const cell = document.createElement('div');
       cell.className = 'cell';
       const tag = document.createElement('div');

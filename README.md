@@ -89,7 +89,9 @@ built around that:
   fallback — brand card only, generic "weekly specials in store" ticker
   lines from `fallback_lines` in config.json — and the job is marked
   **failed**, which sends you GitHub's failure email.
-- A Saturday retry run self-heals a late-posted Friday flyer.
+- The daily run self-heals a late-posted Friday flyer.
+- Weekend specials end before the flyer does. Their slides carry the end time
+  and the "rest of week" slide, and the sign switches at midnight by itself.
 - To fix a broken scrape: reload the flyer page, re-export the HAR, re-run
   `discover.py` (token rotation), or send `data/raw_sample.json` /
   `observed_urls` to Claude (field/endpoint changes).

@@ -60,7 +60,7 @@ RELOAD_SECONDS = 1800  # self-update check every 30 min, so a Friday-morning
                        # power-cycles the sign (happened 2026-08-28).
 RETRY_SECONDS = 300    # after a failed self-update check -- keep playing the
                        # current deck, look again soon
-JS_VERSION = "2"       # bump whenever the inline <script> changes: a running
+JS_VERSION = "3"       # bump whenever the inline <script> changes: a running
                        # sign swaps CSS+slides in place (covered by the build
                        # hash) and only whole-page reloads on a version change
 
@@ -847,6 +847,22 @@ def slide_html(item, index, assets, brands):
     </div>"""
 
 
+def deal_slide(item, index, assets, brands):
+    """One deal. A weekend special also carries its end time and, hidden until
+    then, the slide that replaces it; the page script picks which one plays."""
+    html = slide_html(item, index, assets, brands)
+    if not item.get("until"):
+        return html
+    ends = datetime.datetime.fromisoformat(item["until"])
+    ms = (int(ends.timestamp()) + 1) * 1000
+    tag = '<div class="slide"'
+    out = html.replace(tag, f'{tag} data-until="{ms}"', 1)
+    if item.get("after"):
+        after = slide_html({**item, **item["after"]}, index, assets, brands)
+        out += "\n" + after.replace(tag, f'{tag} data-from="{ms}"', 1)
+    return out
+
+
 def fallback_slide(cfg, assets, dates_line):
     store = escape(cfg.get("store_name", "Weekly Specials"))
     sub = escape(cfg.get("brand_sub", "This Week's Specials"))
@@ -893,7 +909,7 @@ def page(cfg, items, dates_line):
     else:
         evergreen = image_slides(evergreen_slide_uris(evergreen_yields(cfg, items)))
     if items:
-        deal_slides = [slide_html(item, i, assets, brands)
+        deal_slides = [deal_slide(item, i, assets, brands)
                        for i, item in enumerate(items)]
         if promo_slides and promo.get("max_deals"):
             deal_slides = deal_slides[:int(promo["max_deals"])]
@@ -957,6 +973,24 @@ def page(cfg, items, dates_line):
   var slides = document.getElementsByClassName('slide');
   var index = 0;
   var rotTimer = null;
+  var clockSkew = 0;  /* server time minus this player's clock, ms */
+  /* Weekend specials carry data-until; their replacement carries data-from */
+  function playable(el) {{
+    var now = new Date().getTime() + clockSkew;
+    var until = Number(el.getAttribute('data-until'));
+    var from = Number(el.getAttribute('data-from'));
+    return !(until && now >= until) && !(from && now < from);
+  }}
+  function show(start) {{
+    for (var n = 0; n < slides.length; n++) {{
+      var i = (start + n) % slides.length;
+      if (playable(slides[i])) {{
+        index = i;
+        slides[i].className += ' on';
+        return;
+      }}
+    }}
+  }}
   function startRotation() {{
     if (rotTimer) clearInterval(rotTimer);
     rotTimer = null;
@@ -964,12 +998,11 @@ def page(cfg, items, dates_line):
       slides[i].className = slides[i].className.replace(' on', '');
     }}
     index = 0;
-    if (slides.length) slides[0].className += ' on';
-    if (slides.length > 1) {{
+    show(0);
+    if (slides.length) {{
       rotTimer = setInterval(function () {{
         slides[index].className = slides[index].className.replace(' on', '');
-        index = (index + 1) % slides.length;
-        slides[index].className += ' on';
+        show((index + 1) % slides.length);
       }}, {SLIDE_SECONDS * 1000});
     }}
   }}
@@ -1023,6 +1056,10 @@ def page(cfg, items, dates_line):
         if (xhr.readyState !== 4) return;
         var ok = false;
         if (xhr.status === 200 && xhr.responseText) {{
+          try {{
+            var server = Date.parse(xhr.getResponseHeader('Date'));
+            if (server) clockSkew = server - new Date().getTime();
+          }} catch (e) {{}}
           try {{ ok = applyUpdate(xhr.responseText); }} catch (e) {{}}
         }}
         finish(ok);
