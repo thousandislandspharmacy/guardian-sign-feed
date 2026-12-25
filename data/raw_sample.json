@@ -66,36 +66,36 @@
   ],
   "first_two_products": [
     {
-      "id": 1055667462,
-      "name": "POLYSPORIN OR Option+",
-      "sale_story": null,
+      "id": 1055743202,
+      "name": "TROJAN Condoms or Lubricants",
+      "sale_story": "15% OFF*",
       "sku": null,
-      "description": "Cream, Ointment\nor Lotion or\nTea Tree Oil\nSelected\nTypes\nand\u00a0\nSizes",
-      "disclaimer_text": null,
-      "valid_from_timestamp": "2026-12-18T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-24T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24533857/d2f17026-e4ef-11f1-bdcc-0e690bdc9602/x_large",
+      "description": "Selected Types and Sizes",
+      "disclaimer_text": "*Our regular retail price",
+      "valid_from_timestamp": "2026-12-25T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-31T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24535704/fee03f70-e510-11f1-a50a-f6b865e53f02/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
       "custom_id_field_4": null,
       "custom_id_field_5": null,
       "custom_id_field_6": null,
-      "valid_from": "2026-12-18",
-      "valid_to": "2026-12-24",
+      "valid_from": "2026-12-25",
+      "valid_to": "2026-12-31",
       "categories": [
-        "Pharmacy"
+        "Health & Wellness"
       ],
       "pre_price_text": "",
-      "price_text": "9.99",
-      "post_price_text": "ea.",
+      "price_text": "",
+      "post_price_text": "",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 6344.23,
-      "bottom": -1450.96,
-      "right": 6590.28,
-      "top": -1184.89,
-      "page": 5,
+      "left": 3037.06,
+      "bottom": -862.54,
+      "right": 3366.2,
+      "top": -621.04,
+      "page": 3,
       "item_categories": {
         "l1": {
           "confidence": null,
@@ -109,95 +109,91 @@
         },
         "l3": {
           "confidence": null,
-          "category_name": "First Aid",
-          "google_category_id": 716
-        },
-        "l4": {
-          "confidence": null,
-          "category_name": "Antiseptics & Cleaning Supplies",
-          "google_category_id": 3366
-        },
-        "l5": null,
-        "l6": null,
-        "l7": null
-      },
-      "flyer_id": 8235337,
-      "page_destination": null,
-      "in_store_only": false,
-      "item_type": 1,
-      "average_rating": null,
-      "web_commission_url": null,
-      "item_web_url": null,
-      "brand": "POLYSPORIN | Option+",
-      "images": [
-        "https://f.wishabi.net/page_pdf_images/24533857/d2f17026-e4ef-11f1-bdcc-0e690bdc9602/x_large"
-      ],
-      "original_price": null,
-      "hide_flyer_item_ttm_links_outside_validity": false,
-      "sub_items": []
-    },
-    {
-      "id": 1055667474,
-      "name": "THRIVE",
-      "sale_story": null,
-      "sku": null,
-      "description": "Gum or\nLozenges\n1mg-2mg\n108's\nSelected\nTypes",
-      "disclaimer_text": "\"This product is intended for smoking cessation only. Do not use if you are under 18 years of age. WARNING: This product contains nicotine. Nicotine is highly addictive\".",
-      "valid_from_timestamp": "2026-12-18T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-24T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24533857/d3bb5a58-e4ef-11f1-bdcc-0e690bdc9602/x_large",
-      "custom_id_field_1": null,
-      "custom_id_field_2": null,
-      "custom_id_field_3": null,
-      "custom_id_field_4": null,
-      "custom_id_field_5": null,
-      "custom_id_field_6": null,
-      "valid_from": "2026-12-18",
-      "valid_to": "2026-12-24",
-      "categories": [
-        "Grocery"
-      ],
-      "pre_price_text": "",
-      "price_text": "29.99",
-      "post_price_text": "ea.",
-      "hosted_coupon_image": null,
-      "hide_brand_in_pop": false,
-      "left": 6344.7,
-      "bottom": -1720.47,
-      "right": 6592.22,
-      "top": -1451.49,
-      "page": 5,
-      "item_categories": {
-        "l1": {
-          "confidence": null,
-          "category_name": "Food, Beverages & Tobacco",
-          "google_category_id": 319
-        },
-        "l2": {
-          "confidence": null,
-          "category_name": "Food Items",
-          "google_category_id": 342
-        },
-        "l3": {
-          "confidence": null,
-          "category_name": "Candy & Gum",
-          "google_category_id": 344
+          "category_name": "Condoms",
+          "google_category_id": 3363
         },
         "l4": null,
         "l5": null,
         "l6": null,
         "l7": null
       },
-      "flyer_id": 8235337,
+      "flyer_id": 8235570,
       "page_destination": null,
       "in_store_only": false,
       "item_type": 1,
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "Thrive",
+      "brand": "Trojan",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24533857/d3bb5a58-e4ef-11f1-bdcc-0e690bdc9602/x_large"
+        "https://f.wishabi.net/page_pdf_images/24535704/fee03f70-e510-11f1-a50a-f6b865e53f02/x_large"
+      ],
+      "original_price": null,
+      "hide_flyer_item_ttm_links_outside_validity": false,
+      "sub_items": []
+    },
+    {
+      "id": 1055743224,
+      "name": "SECRET ALUMINUM FREE Deodorant",
+      "sale_story": null,
+      "sku": null,
+      "description": "39g-116g\nSelected Types and Sizes",
+      "disclaimer_text": null,
+      "valid_from_timestamp": "2026-12-25T00:00:00-05:00",
+      "valid_to_timestamp": "2026-12-31T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24535708/166d9322-e511-11f1-840e-b2b41a5bcc84/x_large",
+      "custom_id_field_1": null,
+      "custom_id_field_2": null,
+      "custom_id_field_3": null,
+      "custom_id_field_4": null,
+      "custom_id_field_5": null,
+      "custom_id_field_6": null,
+      "valid_from": "2026-12-25",
+      "valid_to": "2026-12-31",
+      "categories": [
+        "Grocery"
+      ],
+      "pre_price_text": "",
+      "price_text": "6.99",
+      "post_price_text": "ea.",
+      "hosted_coupon_image": null,
+      "hide_brand_in_pop": false,
+      "left": 5607.71,
+      "bottom": -1451.53,
+      "right": 5853.58,
+      "top": -1184.99,
+      "page": 5,
+      "item_categories": {
+        "l1": {
+          "confidence": null,
+          "category_name": "Health & Beauty",
+          "google_category_id": 709
+        },
+        "l2": {
+          "confidence": null,
+          "category_name": "Personal Care",
+          "google_category_id": 727
+        },
+        "l3": {
+          "confidence": null,
+          "category_name": "Deodorant & Anti-Perspirant",
+          "google_category_id": 732
+        },
+        "l4": null,
+        "l5": null,
+        "l6": null,
+        "l7": null
+      },
+      "flyer_id": 8235570,
+      "page_destination": null,
+      "in_store_only": false,
+      "item_type": 1,
+      "average_rating": null,
+      "web_commission_url": null,
+      "item_web_url": null,
+      "brand": "Secret",
+      "images": [
+        "https://f.wishabi.net/page_pdf_images/24535708/166d9322-e511-11f1-840e-b2b41a5bcc84/x_large"
       ],
       "original_price": null,
       "hide_flyer_item_ttm_links_outside_validity": false,
