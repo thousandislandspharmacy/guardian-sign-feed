@@ -1,254 +1,254 @@
 {
  "publication": {
-  "id": 8235570,
+  "id": 8252266,
   "name": "Promotional Flyer 25 km",
-  "valid_from": "2026-12-25",
-  "valid_to": "2026-12-31"
+  "valid_from": "2027-01-01",
+  "valid_to": "2027-01-07"
  },
- "generated_at": "2026-12-31T18:26:24+00:00",
+ "generated_at": "2027-01-01T16:12:50+00:00",
  "flyer_url": "https://www.guardian-ida-remedysrx.ca/en/flyer?storeCode=7063802&retailerId=guardian",
  "items": [
   {
-   "name": "DEPEND or POISE \u2014 Incontinence Underwear, Pads or Underpads Selected Types and Sizes",
-   "price": "$14.99",
+   "name": "NOSH & CO. \u2014 225g-250g Selected Types Cheese Crunchies or Family Size Chips",
+   "price": "$2.99",
    "qualifier": "",
    "story": "",
    "image": "img/00.png"
   },
   {
-   "name": "TYLENOL, MOTRIN or ADVIL \u2014 Infants' & Children's Fever & Pain Liquid or Tablets 15mL-120mL or Tablets 20's Selected Types",
-   "price": "$7.99",
+   "name": "TENA PROskin Stretch Briefs \u2014 Selected Types and Sizes",
+   "price": "30% OFF",
    "qualifier": "",
    "story": "",
    "image": "img/01.png"
   },
   {
-   "name": "TYLENOL or MOTRIN \u2014 Pain Relief Tablets, Caplets, Liquid Gels 40's-150's or Easy Dissolve Powder 32's Selected Types",
-   "price": "$14.99",
+   "name": "ALWAYS or TENA \u2014 Pads or Liners Selected Types and Sizes",
+   "price": "$6.49",
    "qualifier": "",
    "story": "",
    "image": "img/02.png"
   },
   {
-   "name": "OLLY or WAMPOLE \u2014 Vitamins, Gummies or Suplements Selected Types and Sizes",
-   "price": "30% OFF",
+   "name": "TYLENOL or MOTRIN \u2014 Pain Relief Tablets or Caplets 18's-120's or Liquid Gels 72's Selected Types",
+   "price": "$9.49",
    "qualifier": "",
    "story": "",
    "image": "img/03.png"
   },
   {
-   "name": "BOOST, ENSURE MAX, PEDIASURE OR PREMIER PROTEIN \u2014 Selected Types and Sizes",
-   "price": "$11.99",
+   "name": "ADVIL \u2014 Cold, Sinus or Flu Tablets, Caplets or Liqui-Gels 32's-40's Selected Types",
+   "price": "$14.99",
    "qualifier": "",
    "story": "",
    "image": "img/04.png"
   },
   {
-   "name": "Option+ Arthritis Pain Relief Caplets 650mg \u2014 100's",
-   "price": "$9.99",
+   "name": "BAND-AID OR POLYSPORIN \u2014 Bandages, Cream, Ointment or Option+, First Aid Kits Selected Types and Sizes",
+   "price": "20% OFF",
    "qualifier": "",
-   "story": "Save up to $7",
+   "story": "",
    "image": "img/05.png"
   },
   {
-   "name": "G-U-M \u2014 Toothbrush, Tongue Cleaner, PROXABRUSH Cleaner or Floss Selected Types and Sizes",
-   "price": "20% OFF",
+   "name": "IMODIUM \u2014 Liquid Gel Capsules 12's, Quick Dissolve Tablets 10's or Liquid 240mL",
+   "price": "$13.99",
    "qualifier": "",
    "story": "",
    "image": "img/06.png"
   },
   {
-   "name": "Option+ \u2014 Nasal + Sinus Decongestant Relief Tablets 24's",
-   "price": "$5.99",
+   "name": "NATURE'S BOUNTY, DISNEY, IRON KIDS or Option+ \u2014 KIDS or Kids Vitamins, Supplements or Gummies Selected Types",
+   "price": "30% OFF",
    "qualifier": "",
-   "story": "Save up to $3.30",
+   "story": "",
    "image": "img/07.png"
   },
   {
-   "name": "SECRET ALUMINUM FREE Deodorant \u2014 39g-116g Selected Types and Sizes",
-   "price": "$6.99",
+   "name": "ENSURE or GLUCERNA \u2014 Nutritional Drinks Selected Types and Sizes",
+   "price": "$11.99",
    "qualifier": "",
-   "story": "",
+   "story": "Rest of week $12.49",
    "image": "img/08.png"
   },
   {
-   "name": "Option+ Ibuprofen Children's Oral Suspension \u2014 120mL",
-   "price": "$6.99",
+   "name": "ENSURE \u2014 Nutritional Drinks 16's Selected Types",
+   "price": "$41.99",
    "qualifier": "",
-   "story": "Save up to $3.80",
+   "story": "",
    "image": "img/09.png"
   },
   {
-   "name": "NAIR or BIC \u2014 Hair Removal Products or Razors Selected Types and Sizes",
-   "price": "20% OFF",
+   "name": "Option+ \u2014 Antibiotic Cream or Ointment 15g Selected Types",
+   "price": "$5.99",
    "qualifier": "",
-   "story": "",
+   "story": "Save up to $4.80",
    "image": "img/10.png"
   },
   {
-   "name": "CANESTEN or Option+ \u2014 Topical Cream 15 or 30g or Footcare Products Selected Types",
-   "price": "30% OFF",
+   "name": "SONICARE PHILIPS \u2014 Oral Care Products Selected Types and Sizes",
+   "price": "20% OFF",
    "qualifier": "",
    "story": "",
    "image": "img/11.png"
   },
   {
-   "name": "RESTORALAX Powder, 7-45 Doses, Sachet's 10's or RESTORAFIBRE Gummies, 30's-140's",
-   "price": "25% OFF",
+   "name": "Option+ Extra Strength Muscle & Back Pain Relief Caplets 40's",
+   "price": "$16.99",
    "qualifier": "",
-   "story": "",
+   "story": "Save up to $12",
    "image": "img/12.png"
   },
   {
-   "name": "Option+ Disposable Underpad",
-   "price": "$7.99",
+   "name": "SECRET or OLD SPICE \u2014 Antiperspirant/Deodorant & Spray or High Endurance Antiperspirant/Deodorant Selected Types and Sizes",
+   "price": "$3.99",
    "qualifier": "",
-   "story": "Save up to $3",
+   "story": "",
    "image": "img/13.png"
   },
   {
-   "name": "ROYALE \u2014 Bathroom Tissue Double 12 Rolls",
-   "price": "$6.99",
+   "name": "Option+ \u2014 24Hr Nasal Allergy Relief 120 Sprays",
+   "price": "$17.99",
    "qualifier": "",
-   "story": "",
+   "story": "Save up to $12",
    "image": "img/14.png"
   },
   {
-   "name": "Option+ \u2014 Fluconazole Capsule 150mg",
-   "price": "$13.99",
+   "name": "PARISSA or GILLETTE \u2014 Hair Removal Products or VENUS & MACH3 Razors, or Shave Cream Selected Types and Sizes",
+   "price": "20% OFF",
    "qualifier": "",
-   "story": "Save up to $4",
+   "story": "",
    "image": "img/15.png"
   },
   {
-   "name": "KIT \u2014 Clay, Peel, or Sheet Face Masks Selected Types",
-   "price": "$1.79",
+   "name": "Option+ Acetaminophen Nighttime Caplets 40's",
+   "price": "$10.99",
    "qualifier": "",
-   "story": "Save up to $1",
+   "story": "Save up to $6",
    "image": "img/16.png"
   },
   {
-   "name": "SYSTANE Eye Care, CLEAR CARE Contact Solution, VITALUX or Option+ Eye or Ear Care Accessories \u2014 Selected Types and Sizes",
-   "price": "20% OFF",
+   "name": "DULCOLAX or IBGARD \u2014 Laxative Tablets 5mg 50's-60's or IBS Symptom Relief Capsules 12's",
+   "price": "25% OFF",
    "qualifier": "",
    "story": "",
    "image": "img/17.png"
   },
   {
-   "name": "NESTL\u00c9 \u2014 Chocolate Bars 33g-60g Selected Types",
-   "price": "$0.99",
+   "name": "Option+ \u2014 Flu, Cough & Cold Complete Caplets 24's Selected Types",
+   "price": "$8.99",
    "qualifier": "",
-   "story": "",
+   "story": "Save up to $4.50",
    "image": "img/18.png"
   },
   {
-   "name": "FLEXITOL or PEDIFIX Footcare Products \u2014 Footcare Products Selected Types",
-   "price": "30% OFF",
+   "name": "CASHMERE OR PUREX or SPONGE TOWELS or BONTERRA \u2014 6-8 rolls Toilet Paper Paper Towel 3's Selected Types and Sizes",
+   "price": "$5.99",
    "qualifier": "",
    "story": "",
    "image": "img/19.png"
   },
   {
-   "name": "L'OR\u00c9AL PARIS, SPLAT or GARNIER \u2014 EXCELLENCE or OLIA Hair Colour Selected Shades",
-   "price": "$10.99",
+   "name": "Option+ \u2014 Epsom Salts 4kg",
+   "price": "$9.99",
    "qualifier": "",
-   "story": "",
+   "story": "Save up to $5",
    "image": "img/20.png"
   },
   {
-   "name": "SINUTAB \u2014 Extra Strength Sinus, Day/Night or Sinus & Allergy Caplets 24's",
-   "price": "$8.99",
+   "name": "NEUTROGENA \u2014 Skin Care Products Selected Types and Sizes",
+   "price": "25% OFF",
    "qualifier": "",
    "story": "",
    "image": "img/21.png"
   },
   {
-   "name": "RHINARIS or SECARIS \u2014 Nasal Treatments Selected Types and Sizes",
-   "price": "25% OFF",
+   "name": "Option+ \u2014 Heavy Legs",
+   "price": "$12.99",
    "qualifier": "",
-   "story": "",
+   "story": "Save up to $6.40",
    "image": "img/22.png"
   },
   {
-   "name": "SALLY HANSEN \u2014 INSTA DRI Nail Polish Selected Types and Shades",
-   "price": "$6.99",
+   "name": "NOSH & CO. \u2014 Chocolate Almonds 250g, Chocolate Peanuts 300 Selected Mixes 200g-250g",
+   "price": "15% OFF",
    "qualifier": "",
-   "story": "Save up to $3",
+   "story": "",
    "image": "img/23.png"
   },
   {
-   "name": "MAYBELLINE \u2014 ULTRA SLIM BROW, EXPRESS BROW DUO or BROW FAST SCULPT Brow Products \u2014 Selected Types and Shades",
-   "price": "$10.99",
+   "name": "DR. SCHOLL'S \u2014 Electronic Foot Files Selected Types and Sizes",
+   "price": "25% OFF",
    "qualifier": "",
-   "story": "Save up to $6.50",
+   "story": "",
    "image": "img/24.png"
   },
   {
-   "name": "REACH or PLACKERS \u2014 Toothbrushes, Flossers & Steripod Toothbrush Sanitizers Selected Types",
-   "price": "20% OFF",
+   "name": "ASSORTED Hair Styling Products \u2014 Selected Types and Sizes",
+   "price": "25% OFF",
    "qualifier": "",
    "story": "",
    "image": "img/25.png"
   },
   {
-   "name": "NIVEA Body Wash or Antiperspirant/Deodorant or DEGREE Antiperspirant/Deodorant \u2014 Selected Types and Sizes",
-   "price": "$5.99",
-   "qualifier": "",
+   "name": "HALLS \u2014 Lozenges Bag 25's-30's Selected Types",
+   "price": "$5.00",
+   "qualifier": "2/",
    "story": "",
    "image": "img/26.png"
   },
   {
-   "name": "OMBRA \u2014 SPA Body Wash or Foam Bath Products Selected Types and Sizes",
-   "price": "20% OFF",
+   "name": "FLONASE Allergy Relief Nasal Spray 120 Doses",
+   "price": "$24.99",
    "qualifier": "",
    "story": "",
    "image": "img/27.png"
   },
   {
-   "name": "SENOKOT \u2014 Laxative Tablets 60's-100's Selected Types",
-   "price": "$10.99",
+   "name": "Kit \u2014 Cosmetic Brushes Selected Types",
+   "price": "30% OFF",
    "qualifier": "",
    "story": "",
    "image": "img/28.png"
   },
   {
-   "name": "CETAPHIL OR GARNIER \u2014 Skin Care Products, Cleansers, Micellar Water, Creams & Acne Patches Selected Types and Sizes",
-   "price": "30% OFF",
+   "name": "CETAPHIL or BIOR\u00c9 \u2014 Skin Care, Facial Cleanser, Scrub, Strips or Towellettes Selected Types and Sizes",
+   "price": "25% OFF",
    "qualifier": "",
    "story": "",
    "image": "img/29.png"
   },
   {
-   "name": "NOSH & CO. \u2014 Candy 100g",
-   "price": "$0.99",
+   "name": "CREST or G-U-M\u00ae ECO \u2014 Toothpaste, Oral Toothbrush , Floss or Clean\u2122 Flosser 60 Selected Types and Sizes",
+   "price": "$3.49",
    "qualifier": "",
    "story": "",
    "image": "img/30.png"
   },
   {
-   "name": "HAIR BIOLOGY \u2014 Hair Care Selected Types and Sizes",
-   "price": "$11.99",
+   "name": "NATIVE \u2014 Selected Types and Sizes Whole Body Deodorant Spray or Stick or Deodorant 75g-99g",
+   "price": "$13.99",
    "qualifier": "",
    "story": "",
    "image": "img/31.png"
   },
   {
-   "name": "HERO \u2014 MIGHTY Acne Patch Selected Types and Sizes",
-   "price": "25% OFF",
+   "name": "LIVE CLEAN \u2014 Liquid Hand Soap 400mL-500mL Selected Types and Sizes",
+   "price": "$4.99",
    "qualifier": "",
    "story": "",
    "image": "img/32.png"
   },
   {
-   "name": "REVLON \u2014 GLIMMER LIP, PHOTOREADY or SUPER LUSTROUS Cosmetics Selected Types and Shades",
+   "name": "PHILLIPS \u2014 Milk of Magnesia Antacid Liquid 769mL",
    "price": "$9.99",
    "qualifier": "",
-   "story": "Save up to $5.30",
+   "story": "",
    "image": "img/33.png"
   },
   {
-   "name": "LISTERINE \u2014 CLASSIC Mouthwash 1.5L Selected Types",
-   "price": "$6.99",
+   "name": "savvy \u2014 3 Rolls Paper Towel",
+   "price": "$8.99",
    "qualifier": "",
    "story": "",
    "image": "img/34.png"

@@ -66,36 +66,36 @@
   ],
   "first_two_products": [
     {
-      "id": 1055743202,
-      "name": "TROJAN Condoms or Lubricants",
-      "sale_story": "15% OFF*",
+      "id": 1057748917,
+      "name": "COLD-FX",
+      "sale_story": null,
       "sku": null,
-      "description": "Selected Types and Sizes",
-      "disclaimer_text": "*Our regular retail price",
-      "valid_from_timestamp": "2026-12-25T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-31T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24535704/fee03f70-e510-11f1-a50a-f6b865e53f02/x_large",
+      "description": "Daily Support\nCapsules 45's-60's\nSelected Types",
+      "disclaimer_text": "Rest of week $26.99",
+      "valid_from_timestamp": "2027-01-01T00:00:00-05:00",
+      "valid_to_timestamp": "2027-01-03T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24601938/ee777d5e-eb07-11f1-a6ff-3299cf9d9945/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
       "custom_id_field_4": null,
       "custom_id_field_5": null,
       "custom_id_field_6": null,
-      "valid_from": "2026-12-25",
-      "valid_to": "2026-12-31",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-01-03",
       "categories": [
         "Health & Wellness"
       ],
       "pre_price_text": "",
-      "price_text": "",
-      "post_price_text": "",
+      "price_text": "22.99",
+      "post_price_text": "ea.",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 3037.06,
-      "bottom": -862.54,
-      "right": 3366.2,
-      "top": -621.04,
-      "page": 3,
+      "left": 31.08,
+      "bottom": -2157.58,
+      "right": 318.21,
+      "top": -1909.66,
+      "page": 1,
       "item_categories": {
         "l1": {
           "confidence": null,
@@ -109,60 +109,64 @@
         },
         "l3": {
           "confidence": null,
-          "category_name": "Condoms",
-          "google_category_id": 3363
+          "category_name": "Fitness & Nutrition",
+          "google_category_id": 717
         },
-        "l4": null,
+        "l4": {
+          "confidence": null,
+          "category_name": "Vitamins & Supplements",
+          "google_category_id": 3380
+        },
         "l5": null,
         "l6": null,
         "l7": null
       },
-      "flyer_id": 8235570,
+      "flyer_id": 8252266,
       "page_destination": null,
       "in_store_only": false,
       "item_type": 1,
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "Trojan",
+      "brand": "Cold-FX",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24535704/fee03f70-e510-11f1-a50a-f6b865e53f02/x_large"
+        "https://f.wishabi.net/page_pdf_images/24601938/ee777d5e-eb07-11f1-a6ff-3299cf9d9945/x_large"
       ],
       "original_price": null,
       "hide_flyer_item_ttm_links_outside_validity": false,
       "sub_items": []
     },
     {
-      "id": 1055743224,
-      "name": "SECRET ALUMINUM FREE Deodorant",
-      "sale_story": null,
+      "id": 1057748893,
+      "name": "ENSURE or GLUCERNA",
+      "sale_story": "Rest of week $12.49",
       "sku": null,
-      "description": "39g-116g\nSelected Types and Sizes",
+      "description": "Nutritional Drinks\nSelected Types and\u00a0Sizes",
       "disclaimer_text": null,
-      "valid_from_timestamp": "2026-12-25T00:00:00-05:00",
-      "valid_to_timestamp": "2026-12-31T23:59:59-05:00",
-      "image_url": "https://f.wishabi.net/page_pdf_images/24535708/166d9322-e511-11f1-840e-b2b41a5bcc84/x_large",
+      "valid_from_timestamp": "2027-01-01T00:00:00-05:00",
+      "valid_to_timestamp": "2027-01-03T23:59:59-05:00",
+      "image_url": "https://f.wishabi.net/page_pdf_images/24601938/ecdaf002-eb07-11f1-a6ff-3299cf9d9945/x_large",
       "custom_id_field_1": null,
       "custom_id_field_2": null,
       "custom_id_field_3": null,
       "custom_id_field_4": null,
       "custom_id_field_5": null,
       "custom_id_field_6": null,
-      "valid_from": "2026-12-25",
-      "valid_to": "2026-12-31",
+      "valid_from": "2027-01-01",
+      "valid_to": "2027-01-03",
       "categories": [
         "Grocery"
       ],
       "pre_price_text": "",
-      "price_text": "6.99",
+      "price_text": "11.99",
       "post_price_text": "ea.",
       "hosted_coupon_image": null,
       "hide_brand_in_pop": false,
-      "left": 5607.71,
-      "bottom": -1451.53,
-      "right": 5853.58,
-      "top": -1184.99,
-      "page": 5,
+      "left": 31.74,
+      "bottom": -1363.76,
+      "right": 321.49,
+      "top": -1136.83,
+      "page": 1,
       "item_categories": {
         "l1": {
           "confidence": null,
@@ -171,29 +175,33 @@
         },
         "l2": {
           "confidence": null,
-          "category_name": "Personal Care",
-          "google_category_id": 727
+          "category_name": "Health Care",
+          "google_category_id": 710
         },
         "l3": {
           "confidence": null,
-          "category_name": "Deodorant & Anti-Perspirant",
-          "google_category_id": 732
+          "category_name": "Fitness & Nutrition",
+          "google_category_id": 717
         },
-        "l4": null,
+        "l4": {
+          "confidence": null,
+          "category_name": "Nutrition Drinks & Shakes",
+          "google_category_id": 3376
+        },
         "l5": null,
         "l6": null,
         "l7": null
       },
-      "flyer_id": 8235570,
+      "flyer_id": 8252266,
       "page_destination": null,
       "in_store_only": false,
       "item_type": 1,
       "average_rating": null,
       "web_commission_url": null,
       "item_web_url": null,
-      "brand": "Secret",
+      "brand": "ENSURE | GLUCERNA",
       "images": [
-        "https://f.wishabi.net/page_pdf_images/24535708/166d9322-e511-11f1-840e-b2b41a5bcc84/x_large"
+        "https://f.wishabi.net/page_pdf_images/24601938/ecdaf002-eb07-11f1-a6ff-3299cf9d9945/x_large"
       ],
       "original_price": null,
       "hide_flyer_item_ttm_links_outside_validity": false,
